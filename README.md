@@ -177,13 +177,13 @@ As principais funcionalidades previstas para o Nidolab são:
 
 ### RA1 — Frameworks CSS e layouts responsivos
 
-* [ ] ID 01 — Protótipo adaptável para mobile e desktop.
-* [ ] ID 02 — Layout responsivo utilizando MaterializeCSS.
-* [ ] ID 03 — Layout responsivo utilizando CSS puro com Flexbox/Grid.
-* [ ] ID 04 — Componentes do MaterializeCSS e componentes JavaScript.
-* [ ] ID 05 — Utilização de unidades relativas.
+* [ x ] ID 01 — Protótipo adaptável para mobile e desktop.
+* [ x ] ID 02 — Layout responsivo utilizando Bootstrap.
+* [ x ] ID 03 — Layout responsivo utilizando CSS puro com Flexbox/Grid.
+* [ ] ID 04 — Componentes do Bootstrap e componentes JavaScript.
+* [ x ] ID 05 — Utilização de unidades relativas.
 * [ ] ID 06 — Aplicação de Design System.
-* [ ] ID 07 — Utilização de Sass/SCSS.
+* [ x ] ID 07 — Utilização de Sass/SCSS.
 * [ ] ID 08 — Tipografia responsiva ou fluida.
 * [ ] ID 09 — Imagens responsivas.
 * [ ] ID 10 — Otimização e carregamento adaptativo de imagens.

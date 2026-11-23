@@ -10,10 +10,10 @@ $primary-light:  #dceef5;   // fundo suave derivado do primário (cards, badges)
 // --- Paleta secundária ---
 // Tons quentes/terrosos da marca (harmonizam com o azul-petróleo primário)
 $secondary:        #664422;  // tom marrom quente (cor secundária principal)
-$secondary-hover:  #4e3318;  // variante escura para hover/active
-$secondary-dark:   #503316;  // versão escura de alto contraste (AAA) para textos e links sobre fundo claro
-$secondary-light:  #BB9C7C;  // tom areia/caramelo suave para bordas, badges e destaques visuais
-$secondary-subtle: #f6efe8;  // fundo suave derivado do secundário (análogo ao $primary-light)
+$secondary-hover:  #523416;  // variante escura para hover/active
+$secondary-dark:   #33271B;  // versão escura de alto contraste (AAA) para textos e links sobre fundo claro
+$secondary-light:  #CCB095;  // tom areia/caramelo suave para bordas, badges e destaques visuais
+$secondary-subtle: #FFEEDE;  // fundo suave derivado do secundário (análogo ao $primary-light)
 
 // --- Superfícies ---
 $surface:        #f1f8fb;   // fundo geral da página (levíssimo azul)
@@ -33,7 +33,7 @@ $radius-card:    1rem;      // border-radius padrao de cards
 $radius-btn:     0.5rem;    // border-radius de botoes
 $transition:     all 0.2s ease-in-out;
 
-// --- Cores dos tipos Pokemon ---
+// --- Cores dos tipos Pokémon (usadas nos cards e badges via variáveis CSS) ---
 $type-dragon:    #0284c7;
 $type-ground:    #b45309;
 $type-steel:     #64748b;
@@ -41,11 +41,17 @@ $type-fairy:     #ec4899;
 $type-ghost:     #6b21a8;
 $type-fire:      #dc2626;
 $type-water:     #2563eb;
-$type-electric:  #ca8a04;   // escurecido: amarelo puro nao le bem no branco
+$type-electric:  #ca8a04;
 $type-grass:     #16a34a;
 $type-dark:      #1e293b;
 $type-fighting:  #c2410c;
-$type-flying:    #0284c7;   // escurecido: ciano claro nao le bem no branco
+$type-flying:    #55b2cb;
+$type-rock:      #73706b;
+$type-poison:    #5a2162;
+$type-ice:       #98D8D8;
+$type-psychic:   #F95587;
+$type-bug:       #A6B91A;
+$type-normal:    #676967;
 
 // --- Z-index ---
 $z-bottom-nav:   1030;

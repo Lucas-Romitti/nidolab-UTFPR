@@ -1,11 +1,10 @@
-@charset "UTF-8";
+﻿@charset "UTF-8";
 /*!
  * Bootstrap  v5.3.8 (https://getbootstrap.com/)
  * Copyright 2011-2025 The Bootstrap Authors
  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
  */
 @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap");
-@import url("../../node_modules/bootstrap-icons/font/bootstrap-icons.min.css");
 :root,
 [data-bs-theme=light] {
   --bs-blue: #0d6efd;
@@ -11863,18 +11862,6 @@ textarea.form-control-lg {
 }
 :root {
   --bs-font-sans-serif: Space Grotesk, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif;
-  --nidolab-primary: #225566;
-  --nidolab-primary-hover: #19404d;
-  --nidolab-primary-light: #dceef5;
-  --nidolab-secondary: #664422;
-  --nidolab-secondary-hover: #4e3318;
-  --nidolab-secondary-dark: #503316;
-  --nidolab-secondary-light: #BB9C7C;
-  --nidolab-secondary-subtle: #f6efe8;
-  --nidolab-surface: #f1f8fb;
-  --nidolab-card-bg: #ffffff;
-  --nidolab-border-subtle: #cfe8f0;
-  --nidolab-text-muted: #4a6276;
   --type-dragon: #0284c7;
   --type-ground: #b45309;
   --type-steel: #64748b;
@@ -11890,10 +11877,9 @@ textarea.form-control-lg {
   --type-rock: #73706b;
   --type-poison: #5a2162;
   --type-ice: #98D8D8;
-  --type-psychic:#F95587;
-  --type-bug:#A6B91A;
+  --type-psychic: #F95587;
+  --type-bug: #A6B91A;
   --type-normal: #676967;
-
 }
 
 body {
@@ -11917,20 +11903,6 @@ body {
   color: #fff;
 }
 
-.btn-secondary-lab {
-  background-color: #664422;
-  border-color: #664422;
-  color: #fff;
-  transition: all 0.2s ease-in-out;
-  font-weight: 600;
-  border-radius: 0.5rem;
-}
-.btn-secondary-lab:hover, .btn-secondary-lab:focus {
-  background-color: #4e3318;
-  border-color: #4e3318;
-  color: #fff;
-}
-
 .btn-outline-lab {
   background-color: #ffffff;
   border-color: #225566;
@@ -11945,135 +11917,12 @@ body {
   color: #19404d;
 }
 
-.btn-outline-secondary-lab {
-  background-color: #ffffff;
-  border-color: #664422;
-  color: #664422;
-  transition: all 0.2s ease-in-out;
-  font-weight: 600;
-  border-radius: 0.5rem;
-}
-.btn-outline-secondary-lab:hover {
-  background-color: #f6efe8;
-  border-color: #4e3318;
-  color: #4e3318;
-}
-
 .badge-lab {
   background-color: #dceef5;
   color: #225566;
   font-weight: 600;
   font-size: 0.75rem;
   letter-spacing: 0.05em;
-}
-
-.type-badge--dragon {
-  background-color: #0284c7;
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 0.3rem;
-  padding: 0.2em 0.55em;
-}
-.type-badge--ground {
-  background-color: #b45309;
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 0.3rem;
-  padding: 0.2em 0.55em;
-}
-.type-badge--steel {
-  background-color: #64748b;
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 0.3rem;
-  padding: 0.2em 0.55em;
-}
-.type-badge--fairy {
-  background-color: #ec4899;
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 0.3rem;
-  padding: 0.2em 0.55em;
-}
-.type-badge--ghost {
-  background-color: #6b21a8;
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 0.3rem;
-  padding: 0.2em 0.55em;
-}
-.type-badge--fire {
-  background-color: #dc2626;
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 0.3rem;
-  padding: 0.2em 0.55em;
-}
-.type-badge--water {
-  background-color: #2563eb;
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 0.3rem;
-  padding: 0.2em 0.55em;
-}
-.type-badge--electric {
-  background-color: #ca8a04;
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 0.3rem;
-  padding: 0.2em 0.55em;
-}
-.type-badge--grass {
-  background-color: #16a34a;
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 0.3rem;
-  padding: 0.2em 0.55em;
-}
-.type-badge--dark {
-  background-color: #1e293b;
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 0.3rem;
-  padding: 0.2em 0.55em;
-}
-.type-badge--fighting {
-  background-color: #c2410c;
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 0.3rem;
-  padding: 0.2em 0.55em;
-}
-.type-badge--flying {
-  background-color: #0284c7;
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 0.3rem;
-  padding: 0.2em 0.55em;
 }
 
 .card-lab {
@@ -12083,25 +11932,10 @@ body {
 }
 
 a {
-  color: #503316;
+  color: #33271B;
 }
 a:hover {
   color: #225566;
-}
-
-.navbar.nidolab-header {
-  background: #ffffff;
-  border-bottom: 1px solid #cfe8f0;
-}
-.navbar.nidolab-header .navbar-brand {
-  color: #225566;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  transition: all 0.2s ease-in-out;
-}
-.navbar.nidolab-header .navbar-brand:hover {
-  color: #19404d;
 }
 
 .desktop-nav-links .nav-link {
@@ -12129,13 +11963,12 @@ a:hover {
 
 @media (max-width: 991.98px) {
   .nidolab-bottom-nav {
-    display: block !important;
     position: fixed;
     bottom: 0;
     left: 0;
     right: 0;
     background: #ffffff;
-    border-top: 2px solid #BB9C7C;
+    border-top: 2px solid #CCB095;
     z-index: 1030;
     box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.08);
   }
@@ -12188,91 +12021,6 @@ a:hover {
 
 .progress-bar {
   background-color: #225566;
-}
-
-.badge-secondary-lab {
-  background-color: #f6efe8;
-  color: #503316;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 999px;
-  padding: 0.25em 0.75em;
-  border: 1px solid #BB9C7C;
-}
-
-.card-insight {
-  background: #dceef5;
-  border: 1px solid #cfe8f0;
-  border-radius: 0.75rem;
-  border: 0;
-}
-.card-insight .insight-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  flex-shrink: 0;
-}
-.card-insight .insight-label {
-  font-size: 0.68rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  display: block;
-  margin-bottom: 0.25rem;
-  color: #854d0e;
-}
-.card-insight p {
-  color: #4a6276;
-}
-
-.step-number {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #dceef5;
-  border: 1px solid #cfe8f0;
-  border-radius: 0.5rem;
-  width: 38px;
-  height: 38px;
-  color: #225566;
-  font-weight: 700;
-  border: 0;
-  flex-shrink: 0;
-}
-
-.section-title {
-  color: #1e293b;
-  font-weight: 700;
-}
-.section-title::after {
-  content: "";
-  display: block;
-  width: 2.5rem;
-  height: 3px;
-  background-color: #664422;
-  margin-top: 0.35rem;
-  border-radius: 2px;
-}
-
-footer.nidolab-footer {
-  border-top: 2px solid #BB9C7C;
-  background: #ffffff;
-}
-footer.nidolab-footer span,
-footer.nidolab-footer p {
-  color: #4a6276;
-}
-footer.nidolab-footer a {
-  color: #503316;
-  text-decoration: none;
-  transition: all 0.2s ease-in-out;
-}
-footer.nidolab-footer a:hover {
-  color: #225566;
 }
 
 /*# sourceMappingURL=nidolab-theme.css.map */

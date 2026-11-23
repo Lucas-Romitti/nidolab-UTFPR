@@ -4,27 +4,14 @@
 @use 'variables' as v;
 @use 'mixins' as m;
 
-// --- Importacoes de fontes e icones ---
+// --- Importações de fontes ---
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
-@import url('../../node_modules/bootstrap-icons/font/bootstrap-icons.min.css');
 
-// --- CSS Custom Properties (integracao com Bootstrap) ---
+// --- CSS Custom Properties (apenas as variáveis utilizadas pelo projeto) ---
 :root {
   --bs-font-sans-serif: #{v.$main-font};
-  --nidolab-primary:          #{v.$primary};
-  --nidolab-primary-hover:    #{v.$primary-hover};
-  --nidolab-primary-light:    #{v.$primary-light};
-  --nidolab-secondary:        #{v.$secondary};
-  --nidolab-secondary-hover:  #{v.$secondary-hover};
-  --nidolab-secondary-dark:   #{v.$secondary-dark};
-  --nidolab-secondary-light:  #{v.$secondary-light};
-  --nidolab-secondary-subtle: #{v.$secondary-subtle};
-  --nidolab-surface:          #{v.$surface};
-  --nidolab-card-bg:          #{v.$card-bg};
-  --nidolab-border-subtle:    #{v.$border-subtle};
-  --nidolab-text-muted:       #{v.$text-muted};
 
-  // Tipos Pokemon
+  // Cores de Tipos Pokémon consumidas pelo HTML
   --type-dragon:    #{v.$type-dragon};
   --type-ground:    #{v.$type-ground};
   --type-steel:     #{v.$type-steel};
@@ -37,6 +24,12 @@
   --type-dark:      #{v.$type-dark};
   --type-fighting:  #{v.$type-fighting};
   --type-flying:    #{v.$type-flying};
+  --type-rock:      #{v.$type-rock};
+  --type-poison:    #{v.$type-poison};
+  --type-ice:       #{v.$type-ice};
+  --type-psychic:   #{v.$type-psychic};
+  --type-bug:       #{v.$type-bug};
+  --type-normal:    #{v.$type-normal};
 }
 
 // --- Body ---
@@ -47,19 +40,12 @@ body {
   color: v.$text-color;
 }
 
-// --- Botoes ---
+// --- Botões utilizados no projeto ---
 .btn-primary-lab {
-  // Fundo primario escuro, texto branco: alto contraste
   @include m.btn-interactive(v.$primary, v.$primary-hover);
 }
 
-.btn-secondary-lab {
-  // Fundo secundario marrom escuro, texto branco: alto contraste
-  @include m.btn-interactive(v.$secondary, v.$secondary-hover);
-}
-
 .btn-outline-lab {
-  // Borda primaria, texto primario, fundo branco: legivel
   @include m.btn-base(#ffffff, v.$primary, v.$primary);
 
   &:hover {
@@ -69,19 +55,7 @@ body {
   }
 }
 
-.btn-outline-secondary-lab {
-  // Borda secundaria, texto secundario, fundo branco
-  @include m.btn-base(#ffffff, v.$secondary, v.$secondary);
-
-  &:hover {
-    background-color: v.$secondary-subtle;
-    border-color: v.$secondary-hover;
-    color: v.$secondary-hover;
-  }
-}
-
-// --- Badge generico do lab ---
-// Fundo primario-light (azul suave), texto primary-dark: contraste aprovado
+// --- Badge genérico do lab ---
 .badge-lab {
   background-color: v.$primary-light;
   color: v.$primary;
@@ -90,29 +64,12 @@ body {
   letter-spacing: 0.05em;
 }
 
-// --- Badges de tipos Pokemon ---
-.type-badge {
-  &--dragon   { @include m.type-badge(v.$type-dragon); }
-  &--ground   { @include m.type-badge(v.$type-ground); }
-  &--steel    { @include m.type-badge(v.$type-steel); }
-  &--fairy    { @include m.type-badge(v.$type-fairy); }
-  &--ghost    { @include m.type-badge(v.$type-ghost); }
-  &--fire     { @include m.type-badge(v.$type-fire); }
-  &--water    { @include m.type-badge(v.$type-water); }
-  &--electric { @include m.type-badge(v.$type-electric); }
-  &--grass    { @include m.type-badge(v.$type-grass); }
-  &--dark     { @include m.type-badge(v.$type-dark); }
-  &--fighting { @include m.type-badge(v.$type-fighting); }
-  &--flying   { @include m.type-badge(v.$type-flying); }
-}
-
 // --- Card base ---
 .card-lab {
   @include m.card-base();
 }
 
-// --- Links genericos ---
-// secondary-dark garante leitura e contraste acessivel sobre fundo branco/claro
+// --- Links genéricos ---
 a {
   color: v.$secondary-dark;
 

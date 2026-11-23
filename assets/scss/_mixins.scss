@@ -1,10 +1,9 @@
-﻿// ============================================================
-// _mixins.scss — Mixins reutilizaveis do Nidolab
+// ============================================================
+// _mixins.scss — Mixins reutilizáveis do Nidolab
 // ============================================================
 @use 'variables' as v;
 
-// --- Botao base ---
-// Gera os estilos base de um botao com cor de fundo e de texto configuraveis.
+// --- Botão base ---
 @mixin btn-base($bg, $color: #fff, $border: $bg) {
   background-color: $bg;
   border-color: $border;
@@ -14,8 +13,7 @@
   border-radius: v.$radius-btn;
 }
 
-// --- Botao com estado hover ---
-// Aplica btn-base e adiciona estilos de hover/focus.
+// --- Botão com estado hover ---
 @mixin btn-interactive($bg, $bg-hover, $color: #fff) {
   @include btn-base($bg, $color);
 
@@ -27,8 +25,7 @@
   }
 }
 
-// --- Card padrao Nidolab ---
-// Gera um card com borda, border-radius e fundo configuraveis.
+// --- Card padrão Nidolab ---
 @mixin card-base($bg: v.$card-bg, $radius: v.$radius-card) {
   background: $bg;
   border: 1px solid v.$border-subtle;
@@ -36,7 +33,6 @@
 }
 
 // --- Flexbox centralizado ---
-// Atalho para display flex com alinhamento central nos dois eixos.
 @mixin flex-center($gap: 0) {
   display: flex;
   align-items: center;
@@ -44,20 +40,7 @@
   @if $gap > 0 { gap: $gap; }
 }
 
-// --- Badge de tipo Pokemon ---
-// Aplica cor de fundo e texto para um badge de tipo.
-@mixin type-badge($bg-color) {
-  background-color: $bg-color;
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  border-radius: 0.3rem;
-  padding: 0.2em 0.55em;
-}
-
 // --- Media query responsiva ---
-// Facilita a escrita de media queries com breakpoints nomeados.
 @mixin respond-to($breakpoint) {
   @if $breakpoint == 'mobile' {
     @media (max-width: 991.98px) { @content; }

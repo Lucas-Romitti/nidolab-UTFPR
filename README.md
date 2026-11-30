@@ -182,10 +182,10 @@ As principais funcionalidades previstas para o Nidolab são:
 * [ x ] ID 03 — Layout responsivo utilizando CSS puro com Flexbox/Grid.
 * [ ] ID 04 — Componentes do Bootstrap e componentes JavaScript.
 * [ x ] ID 05 — Utilização de unidades relativas.
-* [ ] ID 06 — Aplicação de Design System.
+* [ x ] ID 06 — Aplicação de Design System.
 * [ x ] ID 07 — Utilização de Sass/SCSS.
 * [ ] ID 08 — Tipografia responsiva ou fluida.
-* [ ] ID 09 — Imagens responsivas.
+* [ x ] ID 09 — Imagens responsivas.
 * [ ] ID 10 — Otimização e carregamento adaptativo de imagens.
 
 ### RA2 — Formulários e validações

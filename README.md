@@ -77,31 +77,34 @@ O projeto será disponibilizado posteriormente por meio do GitHub Pages.
 
 ```text
 nidolab/
-├── assets/
-│   └── scss/
-│       ├── _base.scss
-│       ├── _layout.scss
-│       ├── _mixins.scss
-│       ├── _variables.scss
-│       └── main.scss
-│
 ├── docs/
-│   ├── prd.md
 │   ├── architecture.md
-│   └── design-system.md
+│   ├── design-system.md
+│   ├── prd.md
+│   └── spec.md
 │
-├── src/
-│   ├── assets/
-│   ├── components/
-│   ├── pages/
-│   ├── services/
-│   ├── styles/
-│   ├── utils/
-│   └── main.js
+├── images/
+│   ├── favicon.ico
+│   ├── regulation-g-320.webp
+│   ├── regulation-g-768.webp
+│   ├── regulation-g-1920.webp
+│   ├── smogon-ou-320.webp
+│   ├── smogon-ou-768.webp
+│   └── smogon-ou-1920.webp
 │
-├── db.json
-├── package.json
+├── node_modules/...
+│
+├── pages/
+│   ├── builder.html
+│   ├── index.html
+│   ├── nidolab-theme.css
+│   ├── pokedex.html
+│   ├── pokemon.html
+│   └── teams.html
+│
 ├── .gitignore
+├── package-lock.json
+├── package.json
 └── README.md
 ```
 
@@ -114,13 +117,13 @@ A organização poderá ser ajustada durante o desenvolvimento, mantendo o princ
 ### 1. Clonar o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/Lucas-Romitti/nidolab-UTFPR.git
 ```
 
 ### 2. Acessar o diretório do projeto
 
 ```bash
-cd nidolab
+cd nidolab-UTFPR
 ```
 
 ### 3. Instalar as dependências
@@ -148,7 +151,7 @@ npx json-server --watch db.json
 Por padrão, o servidor será disponibilizado em:
 
 ```text
-http://localhost:3000
+http://127.0.0.1:5500/pages/index.html
 ```
 
 ### 5. Executar o frontend
@@ -180,13 +183,13 @@ As principais funcionalidades previstas para o Nidolab são:
 * [ x ] ID 01 — Protótipo adaptável para mobile e desktop.
 * [ x ] ID 02 — Layout responsivo utilizando Bootstrap.
 * [ x ] ID 03 — Layout responsivo utilizando CSS puro com Flexbox/Grid.
-* [ ] ID 04 — Componentes do Bootstrap e componentes JavaScript.
+* [ x ] ID 04 — Componentes do Bootstrap e componentes JavaScript.
 * [ x ] ID 05 — Utilização de unidades relativas.
 * [ x ] ID 06 — Aplicação de Design System.
-* [ x ] ID 07 — Utilização de Sass/SCSS.
-* [ ] ID 08 — Tipografia responsiva ou fluida.
+* [  ] ID 07 — Utilização de Sass/SCSS.
+* [ x ] ID 08 — Tipografia responsiva ou fluida.
 * [ x ] ID 09 — Imagens responsivas.
-* [ ] ID 10 — Otimização e carregamento adaptativo de imagens.
+* [ x ] ID 10 — Otimização e carregamento adaptativo de imagens.
 
 ### RA2 — Formulários e validações
 
@@ -197,7 +200,7 @@ As principais funcionalidades previstas para o Nidolab são:
 
 ### RA3 — Ferramentas de desenvolvimento
 
-* [ ] ID 15 — Node.js e NPM.
+* [ x ] ID 15 — Node.js e NPM.
 * [ x ] ID 16 — Git/GitHub e `.gitignore`.
 * [ x ] ID 17 — README.md padronizado.
 * [ ] ID 18 — Organização modular dos arquivos.

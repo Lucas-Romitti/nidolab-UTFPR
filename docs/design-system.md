@@ -11,14 +11,10 @@ Neste projeto, utilizamos um framework UI e aplicamos customizações pontuais p
 
 As variáveis de cor do framework foram escolhidas para induzir o usuário ao erro ou alertá-lo (tarde demais) sobre as taxas:
 
-- **Cor Primária (Atenção/Taxas):** `#D32F2F` _(Red darken-2)_
-  - _Uso:_ Botões de confirmação de transações (saque, depósito), ícones de taxas no extrato e alertas. Representa o perigo constante para o bolso do cliente.
-- **Cor Secundária (Base):** `#212121` _(Grey darken-4)_
-  - _Uso:_ Barra de navegação (Navbar), rodapé e textos de destaque. Transmite frieza institucional.
-- **Cor de Fundo (Background):** `#F5F5F5` _(Grey lighten-4)_
-  - _Uso:_ Fundo de todas as páginas para destacar os painéis brancos flutuantes.
-- **Cor de Sucesso:** `#388E3C` _(Green darken-2)_
-  - _Uso:_ Extremamente restrito. Usado apenas em mensagens onde o _banco_ leva vantagem (ex: "Taxa cobrada com sucesso!").
+- **Cor Primária :** `#225566` _(Ciano Fechado)_
+  - _Uso:_ Usado em elementos em destaque, tanto links quanto botões e todos os tipos de elementos.
+- **Cor Secundária:** `#664422` _(Marrom café)_
+  - _Uso:_ Mais usado em textos e elementos secundários, mas ainda sim importantes.
 
 ### 3. Tipografia
 

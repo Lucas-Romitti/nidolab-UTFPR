@@ -44,16 +44,56 @@
     </div>
   </header>
 
+
+
   <main class="container-xl py-3 py-lg-4">
     <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
-      <div class="btn-group" role="group">
-        <button type="button" class="btn btn-sm btn-primary-lab">Todos (3)</button>
-        <button type="button" class="btn btn-sm btn-outline-secondary">VGC 2025</button>
-        <button type="button" class="btn btn-sm btn-outline-secondary">Reg G</button>
-        <button type="button" class="btn btn-sm btn-outline-secondary">Smogon OU</button>
+      <div class="btn-group d-flex flex-wrap">
+        <button type="button" class="btn btn-sm btn-primary-lab">Todos (2)</button>
+        <button type="button" class="btn btn-sm btn-outline-secondary">VGC · REG G</button>
+        <button type="button" class="btn btn-sm btn-outline-secondary">VGC · REG D</button>
+        <button type="button" class="btn btn-sm btn-outline-secondary">VGC · REG I</button>
+        <button type="button" class="btn btn-sm btn-outline-secondary">OU</button>
+        <button type="button" class="btn btn-sm btn-outline-secondary">UU</button>
+        <button type="button" class="btn btn-sm btn-outline-secondary">RU</button>
       </div>
       <small class="text-muted">Ordenado por mais recente</small>
     </div>
+
+    <!--Botão para criação de equipe -->
+    <div class="create-team col-12 py-3 ">
+      <button type="button" class="btn btn-primary-lab w-100 d-flex justify-content-center gap-3" data-bs-toggle="modal" data-bs-target="#createTeamModal">
+        <i class="bi bi-plus-circle"></i>Criar Nova Equipe
+      </button>
+    </div>
+    <!--Modal com Formulário para criação de equipe -->
+    <div class="modal fade" id="createTeamModal">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header d-block align-items-center text-center ">
+            <h2>Criar Nova Equipe</h2>
+          </div>
+          <div class="modal-body">
+            
+            <p>Insira aqui as informações necessárias para a criação da nova equipe</p>
+            <form class="d-flex flex-column" id="createTeamForm">
+              <label for="teamName" class="fw-semibold">Nome Da Equipe:</label>
+              <input type="text" name="teamName" id="teamName" required minlength="3" maxlength="30">
+            </form>
+          </div>
+          <div class="modal-footer d-flex justify-content-between">
+              <button type="button" class="btn btn-light border fw-semibold" data-bs-dismiss="modal">Cancelar</button>
+              <button type="submit" class="btn btn-primary-lab fw-semibold" form="createTeamForm">Cadastrar Equipe</button>
+          </div>
+          <!-- Mensagem de sucesso -->
+          <div id="successMessage" class="alert alert-success d-flex gap-2 fw-semibold d-none" role="alert">
+            <i class="bi bi-check-circle-fill" style="color: #225566;"></i>Equipe cadastrada com sucesso!
+          </div>
+        </div>
+      </div>
+    </div>
+
+
 
     <!-- Lista de Equipes -->
     <div class="row g-3 g-lg-4">
@@ -62,7 +102,7 @@
         <div class="card card-lab p-3 p-md-4 shadow-sm h-100">
           <div class="d-flex justify-content-between align-items-start mb-2">
             <div>
-              <span class="badge badge-lab">VGC 2025 · REG G</span>
+              <span class="badge badge-lab">VGC · REG G</span>
               <h5 class="fw-bold mb-0 mt-1">Hyper Offense</h5>
               <small class="text-secondary">Modificado há 2 dias</small>
             </div>
@@ -92,7 +132,7 @@
         <div class="card card-lab p-3 p-md-4 shadow-sm h-100">
           <div class="d-flex justify-content-between align-items-start mb-2">
             <div>
-              <span class="badge bg-success-subtle text-success border">SMOGON OU</span>
+              <span class="badge bg-success-subtle text-success border">OU</span>
               <h5 class="fw-bold mb-0 mt-1">Balance Core Lab</h5>
               <small class="text-secondary">Modificado há 5 dias</small>
             </div>
@@ -176,5 +216,6 @@
   </nav>
 
   <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/teams.js"></script>
 </body>
 </html>

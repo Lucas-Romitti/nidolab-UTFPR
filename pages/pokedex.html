@@ -81,8 +81,11 @@
     <div class="card card-lab p-3 mb-3 shadow-xs">
       <div class="input-group mb-3">
         <span class="input-group-text bg-white border-end-0"><i class="bi bi-search text-muted"></i></span>
-        <input type="text" class="form-control border-start-0 ps-0" placeholder="Pesquisar por nome, número ou tier..." value="">
+        <input type="text" id="pokemonSearch" class="form-control border-start-0 ps-0" placeholder="Pesquisar por espécie ou n°" value="">
         <button class="btn btn-outline-secondary border-start-0" type="button"><i class="bi bi-x-circle-fill"></i></button>
+      </div>
+      <div class="invalid-input d-flex gap-2 px-2 mb-2  d-none" id="invalidInput">
+        <i class="bi bi-exclamation-triangle"></i> Digite uma espécie ou n° válido de Pokémon
       </div>
 
       <div class="filter-pills-scroll">
@@ -295,5 +298,6 @@
   </nav>
 
   <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/pokedex.js"></script>
 </body>
 </html>

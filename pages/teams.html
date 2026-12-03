@@ -53,9 +53,9 @@
         <button type="button" class="btn btn-sm btn-outline-secondary">VGC · REG G</button>
         <button type="button" class="btn btn-sm btn-outline-secondary">VGC · REG D</button>
         <button type="button" class="btn btn-sm btn-outline-secondary">VGC · REG I</button>
+        <button type="button" class="btn btn-sm btn-outline-secondary">Ubers</button>
         <button type="button" class="btn btn-sm btn-outline-secondary">OU</button>
         <button type="button" class="btn btn-sm btn-outline-secondary">UU</button>
-        <button type="button" class="btn btn-sm btn-outline-secondary">RU</button>
       </div>
       <small class="text-muted">Ordenado por mais recente</small>
     </div>
@@ -66,35 +66,6 @@
         <i class="bi bi-plus-circle"></i>Criar Nova Equipe
       </button>
     </div>
-    <!--Modal com Formulário para criação de equipe -->
-    <div class="modal fade" id="createTeamModal">
-      <div class="modal-dialog">
-        <div class="modal-content">
-          <div class="modal-header d-block align-items-center text-center ">
-            <h2>Criar Nova Equipe</h2>
-          </div>
-          <div class="modal-body">
-            
-            <p>Insira aqui as informações necessárias para a criação da nova equipe</p>
-            <form class="d-flex flex-column" id="createTeamForm">
-              <label for="teamName" class="fw-semibold">Nome Da Equipe:</label>
-              <input type="text" name="teamName" id="teamName" required minlength="3" maxlength="30">
-            </form>
-          </div>
-          <div class="modal-footer d-flex justify-content-between">
-              <button type="button" class="btn btn-light border fw-semibold" data-bs-dismiss="modal">Cancelar</button>
-              <button type="submit" class="btn btn-primary-lab fw-semibold" form="createTeamForm">Cadastrar Equipe</button>
-          </div>
-          <!-- Mensagem de sucesso -->
-          <div id="successMessage" class="alert alert-success d-flex gap-2 fw-semibold d-none" role="alert">
-            <i class="bi bi-check-circle-fill" style="color: #225566;"></i>Equipe cadastrada com sucesso!
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-
     <!-- Lista de Equipes -->
     <div class="row g-3 g-lg-4">
       <!-- Time 1 -->
@@ -158,6 +129,63 @@
       </div>
     </div>
   </main>
+
+
+        <!--Modal com Formulário para criação de equipe -->
+    <div class="modal fade align-items-center" id="createTeamModal">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header d-block align-items-center text-center ">
+            <h2>Criar Nova Equipe</h2>
+          </div>
+          <div class="modal-body">
+              <form class="d-flex flex-column" id="createTeamForm">
+                <div class="team-name mb-3">
+                  <label for="teamName" class="fw-semibold">Nome Da Equipe:</label>
+                  <input type="text" name="teamName" id="teamName" required minlength="3" maxlength="30">
+                </div>
+                <div class="team-genre mb-3">
+                  <label class="fw-semibold">
+                    Modalidade da Equipe
+                  </label>
+                  <div class="form-check">
+                    <label for="singles" class="form-check-label">Singles</label>
+                    <input class="form-check-input" type="radio" name="teamGenre" id="singles" value="Singles" required>
+                  </div>
+                  <div class="form-check">
+                    <label for="doubles" class="form-check-label">Doubles</label>
+                    <input class="form-check-input" type="radio" name="teamGenre" id="doubles" value="Doubles" required>
+                  </div>
+
+                </div>
+                <div class="team-format mb-3 d-flex flex-column align-items-start">
+                  <label for="teamFormat" class="fw-semibold">
+                    Escolha o Formato
+                  </label>
+                  <select name="teamFormat" id="teamFormat" disabled>
+                    <option value="">Selecione primeiro a Modalidade</option>
+                  </select>
+                </div>
+                <div class="team-mark mb-3 d-flex flex-column align-items-start gap-1">
+                  <label for="teamMark" class="fw-semibold">Favoritar a Equipe?</label>
+                  <input type="checkbox" name="teamMark" id="teamMark">
+                </div>
+              </form>
+
+          </div>
+          <div class="modal-footer d-flex justify-content-between">
+              <button type="button" class="btn btn-light border fw-semibold" data-bs-dismiss="modal">Cancelar</button>
+              <button type="submit" class="btn btn-primary-lab fw-semibold" form="createTeamForm">Cadastrar Equipe</button>
+          </div>
+        </div>
+      </div>
+    </div>  
+    <!-- Mensagem de sucesso do Formulário-->
+     <div class="d-flex justify-content-center">
+       <div id="successMessage" class="success-message alert alert-success d-flex gap-2 fw-semibold d-none z-1" role="alert">
+         <i class="bi bi-check-circle-fill" style="color: #225566;"></i>Equipe cadastrada com sucesso!
+        </div>
+    </div>
 
   <!-- Modal Nativo de Confirmação de Exclusão -->
   <div class="modal fade" id="deleteTeamModal" tabindex="-1" aria-labelledby="deleteTeamModalLabel" aria-hidden="true">

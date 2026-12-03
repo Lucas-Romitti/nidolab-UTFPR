@@ -193,7 +193,7 @@ As principais funcionalidades previstas para o Nidolab são:
 
 ### RA2 — Formulários e validações
 
-* [ ] ID 11 — Validação HTML nativa.
+* [ x ] ID 11 — Validação HTML nativa.
 * [ ] ID 12 — Validações customizadas utilizando REGEX.
 * [ ] ID 13 — Utilização de checkbox, radio e select.
 * [ ] ID 14 — Utilização de localStorage/sessionStorage.

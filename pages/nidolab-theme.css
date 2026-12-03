@@ -1062,6 +1062,29 @@ a:hover {
     padding-bottom: 84px;
   }
 }
+.success-message{
+  position: fixed;
+  bottom: 10%;
+  width: 80vw;
+  justify-content: center;
+}
+
+.fade-out{
+  transition: opacity 0.5s ease;
+  opacity: 0;
+}
+
+@media (min-width:992px){
+  .success-message{
+    width: auto;
+    bottom: 2%;
+    right: 5%;
+  }
+}
+
+.invalid-input{
+  color: var(--bs-red);
+}
 
 
 

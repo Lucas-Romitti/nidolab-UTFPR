@@ -18,8 +18,9 @@ function getFormats() {
     }
 }
 
-function createTeam() {
-    let name = teamName.value;
+function setTeam() {
+    const name = teamName.value;
+    const format = teamFormat.value;
     let genre, mark = false;
 
     if (doubles.checked) {
@@ -28,8 +29,6 @@ function createTeam() {
     else if (singles.checked) {
         genre = singles.value;
     }
-
-    format = teamFormat.value;
 
     if(teamMark.checked){
         mark = true;
@@ -44,6 +43,12 @@ function createTeam() {
 
     console.log(team);
     return team
+}
+
+function createTeam(team) {
+    let teams = JSON.parse(localStorage.getItem("teams")) || [];
+    teams.push(team);
+    localStorage.setItem("teams", JSON.stringify(teams))
 }
 
 //função para dar o feedback de conclusão (+ fade out)
@@ -71,7 +76,7 @@ teamGenre.forEach((teamGenre) => {
 })
 form.addEventListener("submit", (event) => {
     event.preventDefault();
-    createTeam();
+    createTeam(setTeam());
+    console.log(JSON.parse(localStorage.getItem("teams")))
     getSuccessAlert();
-
 })

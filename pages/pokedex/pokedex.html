@@ -57,12 +57,12 @@
 
       <div class="filter-pills-scroll">
         <button class="btn btn-sm btn-primary-lab rounded-pill px-3">Todos (15)</button>
-        <button class="btn btn-sm btn-outline-secondary rounded-pill px-3">Dragão</button>
-        <button class="btn btn-sm btn-outline-secondary rounded-pill px-3">Terra</button>
-        <button class="btn btn-sm btn-outline-secondary rounded-pill px-3">Água</button>
-        <button class="btn btn-sm btn-outline-secondary rounded-pill px-3">Fogo</button>
-        <button class="btn btn-sm btn-outline-secondary rounded-pill px-3">Aço</button>
-        <button class="btn btn-sm btn-outline-secondary rounded-pill px-3">Fada</button>
+        <button class="btn btn-sm btn-outline-secondary rounded-pill px-3">Dragon</button>
+        <button class="btn btn-sm btn-outline-secondary rounded-pill px-3">Ground</button>
+        <button class="btn btn-sm btn-outline-secondary rounded-pill px-3">Water</button>
+        <button class="btn btn-sm btn-outline-secondary rounded-pill px-3">Fire</button>
+        <button class="btn btn-sm btn-outline-secondary rounded-pill px-3">Steel</button>
+        <button class="btn btn-sm btn-outline-secondary rounded-pill px-3">Fairy</button>
       </div>
     </div>
 
@@ -95,9 +95,8 @@
                     <span class="badge bg-dark" style="font-size: 0.65rem;">#445</span>
                   </div>
                   <div class="d-flex gap-1">
-                    <span class="badge text-white" style="background-color: var(--type-dragon); font-size: 0.6rem;">DRAGÃO</span>
-                    <span class="badge text-white" style="background-color: var(--type-ground); font-size: 0.6rem;">TERRA</span>
-                    <small class="text-muted ms-2">BST 600</small>
+                    <span class="badge text-white" style="background-color: var(--type-dragon); font-size: 0.6rem;">DRAGON</span>
+                    <span class="badge text-white" style="background-color: var(--type-ground); font-size: 0.6rem;">GROUND</span>
                   </div>
                 </div>
               </div>
@@ -122,8 +121,8 @@
                     <span class="badge bg-dark" style="font-size: 0.65rem;">#987</span>
                   </div>
                   <div class="d-flex gap-1">
-                    <span class="badge text-white" style="background-color: var(--type-ghost); font-size: 0.6rem;">FANTASMA</span>
-                    <span class="badge text-white" style="background-color: var(--type-fairy); font-size: 0.6rem;">FADA</span>
+                    <span class="badge text-white" style="background-color: var(--type-ghost); font-size: 0.6rem;">GHOST</span>
+                    <span class="badge text-white" style="background-color: var(--type-fairy); font-size: 0.6rem;">FAIRY</span>
                     <small class="text-muted ms-2">BST 570</small>
                   </div>
                 </div>
@@ -149,7 +148,7 @@
                     <span class="badge bg-dark" style="font-size: 0.65rem;">#812</span>
                   </div>
                   <div class="d-flex gap-1">
-                    <span class="badge text-white" style="background-color: var(--type-grass); font-size: 0.6rem;">PLANTA</span>
+                    <span class="badge text-white" style="background-color: var(--type-grass); font-size: 0.6rem;">GRASS</span>
                     <small class="text-muted ms-2">BST 530</small>
                   </div>
                 </div>
@@ -161,17 +160,19 @@
       </div>
 
       <!-- Detalhes do Pokémon -->
-      <div class="col-12 col-lg-5 detail-panel">
+      <div id= "searchedPokemonContainer" class="col-12 col-lg-5 detail-panel">
+        <div id="pokemonError" class="alert alert-danger d-none" role="alert">
+          Não foi possível conectar a PokéAPI. Tete novamente mais tarde
+        </div>
         <div class="card card-lab p-3 p-md-4 shadow-sm position-sticky" style="top: 80px;">
           <div class="d-flex justify-content-between align-items-start mb-3">
             <div>
-              <span class="badge bg-secondary-subtle text-secondary mb-1">#445 · POKÉDEX</span>
-              <h4 class="fw-bold mb-0 text-dark">Garchomp</h4>
-              <small class="text-secondary">Mach Pokémon · Físico Sweeper</small>
+              <span id="pokemonId" class="badge bg-secondary-subtle text-secondary mb-1">#445 · POKÉDEX</span>
+              <h4 id="pokemonName" class="fw-bold mb-0 text-dark">Garchomp</h4>
             </div>
-            <div class="d-flex gap-1">
-              <span class="badge text-white" style="background-color: var(--type-dragon);">DRAGÃO</span>
-              <span class="badge text-white" style="background-color: var(--type-ground);">TERRA</span>
+            <div id="pokemonTypes" class="d-flex gap-1">
+              <span class="badge text-white" style="background-color: var(--type-dragon);">DRAGON</span>
+              <span class="badge text-white" style="background-color: var(--type-ground);">GROUND</span>
             </div>
           </div>
 
@@ -179,58 +180,55 @@
             <div class="py-4">
               <img
                 src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png"
-                alt="Garchomp" class="img-fluid"
+                alt="Garchomp" class="img-fluid"  id="pokemonImage"
               >
-              <div class="mt-2 text-muted small">1.9 m / 95.0 kg</div>
+              <div  id="pokemonMeasurements" class="mt-2 text-muted small">1.9 m / 95.0 kg</div>
             </div>
           </div>
 
-          <!-- Base Stats (BST 600) -->
+          <!--Stats-->
           <div class="mb-4">
             <div class="d-flex justify-content-between align-items-center mb-2">
-              <small class="fw-bold text-uppercase">Atributos Base (BST: 600)</small>
+              <small class="fw-bold text-uppercase">Atributos Base</small>
             </div>
-
-            <div class="row align-items-center small mb-1">
-              <div class="col-3 text-muted">HP</div>
-              <div class="col-2 fw-bold text-end">108</div>
-              <div class="col-7"><div class="stat-bar-bg"><div class="stat-bar-fill" style="width: 54%;"></div></div></div>
-            </div>
-            <div class="row align-items-center small mb-1">
-              <div class="col-3 text-primary fw-bold" style="color: #f97316 !important;">ATK</div>
-              <div class="col-2 fw-bold text-end">130</div>
-              <div class="col-7"><div class="stat-bar-bg"><div class="stat-bar-fill highlight" style="width: 65%;"></div></div></div>
-            </div>
-            <div class="row align-items-center small mb-1">
-              <div class="col-3 text-muted">DEF</div>
-              <div class="col-2 fw-bold text-end">95</div>
-              <div class="col-7"><div class="stat-bar-bg"><div class="stat-bar-fill" style="width: 48%;"></div></div></div>
-            </div>
-            <div class="row align-items-center small mb-1">
-              <div class="col-3 text-muted">SPA</div>
-              <div class="col-2 fw-bold text-end">80</div>
-              <div class="col-7"><div class="stat-bar-bg"><div class="stat-bar-fill" style="width: 40%;"></div></div></div>
-            </div>
-            <div class="row align-items-center small mb-1">
-              <div class="col-3 text-muted">SPD</div>
-              <div class="col-2 fw-bold text-end">85</div>
-              <div class="col-7"><div class="stat-bar-bg"><div class="stat-bar-fill" style="width: 43%;"></div></div></div>
-            </div>
-            <div class="row align-items-center small mb-1">
-              <div class="col-3 text-muted">SPE</div>
-              <div class="col-2 fw-bold text-end">102</div>
-              <div class="col-7"><div class="stat-bar-bg"><div class="stat-bar-fill" style="width: 51%;"></div></div></div>
-            </div>
+              <div id="pokemonStats">
+                <div class="row align-items-center small mb-1">
+                  <div class="col-3 text-muted">HP</div>
+                  <div class="col-2 fw-bold text-end">108</div>
+                  <div class="col-7"><div class="stat-bar-bg"><div class="stat-bar-fill" style="width: 54%;"></div></div></div>
+                </div>
+                <div class="row align-items-center small mb-1">
+                  <div class="col-3 text-primary">ATK</div>
+                  <div class="col-2 fw-bold text-end">130</div>
+                  <div class="col-7"><div class="stat-bar-bg"><div class="stat-bar-fill" style="width: 65%;"></div></div></div>
+                </div>
+                <div class="row align-items-center small mb-1">
+                  <div class="col-3 text-muted">DEF</div>
+                  <div class="col-2 fw-bold text-end">95</div>
+                  <div class="col-7"><div class="stat-bar-bg"><div class="stat-bar-fill" style="width: 48%;"></div></div></div>
+                </div>
+                <div class="row align-items-center small mb-1">
+                  <div class="col-3 text-muted">SPA</div>
+                  <div class="col-2 fw-bold text-end">80</div>
+                  <div class="col-7"><div class="stat-bar-bg"><div class="stat-bar-fill" style="width: 40%;"></div></div></div>
+                </div>
+                <div class="row align-items-center small mb-1">
+                  <div class="col-3 text-muted">SPD</div>
+                  <div class="col-2 fw-bold text-end">85</div>
+                  <div class="col-7"><div class="stat-bar-bg"><div class="stat-bar-fill" style="width: 43%;"></div></div></div>
+                </div>
+                <div class="row align-items-center small mb-1">
+                  <div class="col-3 text-muted">SPE</div>
+                  <div class="col-2 fw-bold text-end">102</div>
+                  <div class="col-7"><div class="stat-bar-bg"><div class="stat-bar-fill" style="width: 51%;"></div></div></div>
+                </div>
+              </div>
           </div>
 
           <div class="card p-2 bg-light border-0 mb-3 small">
             <div class="d-flex justify-content-between mb-1">
-              <span class="text-muted">Habilidade:</span>
-              <span class="fw-semibold">Rough Skin</span>
-            </div>
-            <div class="d-flex justify-content-between">
-              <span class="text-muted">Item Sugerido:</span>
-              <span class="fw-semibold">Choice Scarf (+50% Vel)</span>
+              <span class="text-muted">Habilidades:</span>
+              <span id="pokemonAbilitys" class="fw-semibold">Rough Skin</span>
             </div>
           </div>
 

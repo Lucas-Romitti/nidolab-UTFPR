@@ -175,10 +175,6 @@ a:hover {
   border: 3px solid #ffffff;
   transition: all 0.2s ease-in-out;
 }
-.nav-fab-btn:hover {
-  background-color: #19404d;
-  color: #fff;
-}
 
 .game-modes-img {
   display: grid;
@@ -213,4 +209,8 @@ a:hover {
   body.has-bottom-nav {
     padding-bottom: 84px;
   }
+}
+
+.invalid-input{
+  color: red;
 }

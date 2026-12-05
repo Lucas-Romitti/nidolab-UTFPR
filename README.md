@@ -180,41 +180,41 @@ As principais funcionalidades previstas para o Nidolab são:
 
 ### RA1 — Frameworks CSS e layouts responsivos
 
-* [ x ] ID 01 — Protótipo adaptável para mobile e desktop.
-* [ x ] ID 02 — Layout responsivo utilizando Bootstrap.
-* [ x ] ID 03 — Layout responsivo utilizando CSS puro com Flexbox/Grid.
-* [ x ] ID 04 — Componentes do Bootstrap e componentes JavaScript.
-* [ x ] ID 05 — Utilização de unidades relativas.
-* [ x ] ID 06 — Aplicação de Design System.
-* [  ] ID 07 — Utilização de Sass/SCSS.
-* [ x ] ID 08 — Tipografia responsiva ou fluida.
-* [ x ] ID 09 — Imagens responsivas.
-* [ x ] ID 10 — Otimização e carregamento adaptativo de imagens.
+* [x] ID 01 — Protótipo adaptável para mobile e desktop.
+* [x] ID 02 — Layout responsivo utilizando Bootstrap.
+* [x] ID 03 — Layout responsivo utilizando CSS puro com Flexbox/Grid.
+* [x] ID 04 — Componentes do Bootstrap e componentes JavaScript.
+* [x] ID 05 — Utilização de unidades relativas.
+* [x] ID 06 — Aplicação de Design System.
+* [ ] ID 07 — Utilização de Sass/SCSS.
+* [x] ID 08 — Tipografia responsiva ou fluida.
+* [x] ID 09 — Imagens responsivas.
+* [x] ID 10 — Otimização e carregamento adaptativo de imagens.
 
 ### RA2 — Formulários e validações
 
-* [ x ] ID 11 — Validação HTML nativa.
-* [ x ] ID 12 — Validações customizadas utilizando REGEX.
-* [ x ] ID 13 — Utilização de checkbox, radio e select.
-* [ x ] ID 14 — Utilização de localStorage/sessionStorage.
+* [x] ID 11 — Validação HTML nativa.
+* [x] ID 12 — Validações customizadas utilizando REGEX.
+* [x] ID 13 — Utilização de checkbox, radio e select.
+* [ ] ID 14 — Utilização de localStorage/sessionStorage.
 
 ### RA3 — Ferramentas de desenvolvimento
 
-* [ x ] ID 15 — Node.js e NPM.
-* [ x ] ID 16 — Git/GitHub e `.gitignore`.
-* [ x ] ID 17 — README.md padronizado.
+* [x] ID 15 — Node.js e NPM.
+* [x] ID 16 — Git/GitHub e `.gitignore`.
+* [x] ID 17 — README.md padronizado.
 * [ ] ID 18 — Organização modular dos arquivos.
 * [ ] ID 19 — ESLint e Prettier.
 
 ### RA4 — Bibliotecas JavaScript
 
-* [ ] ID 20 — Utilização de jQuery.
-* [ ] ID 21 — Utilização de plugin jQuery ou biblioteca complementar.
+* [x] ID 20 — Utilização de jQuery.
+* [x] ID 21 — Utilização de plugin jQuery ou biblioteca complementar.
 
 ### RA5 — Requisições assíncronas
 
-* [ ] ID 22 — Requisições para API Fake para persistência.
-* [ ] ID 23 — Requisições para API Fake para exibição de dados.
+* [x] ID 22 — Requisições para API Fake para persistência.
+* [x] ID 23 — Requisições para API Fake para exibição de dados.
 * [ ] ID 24 — Requisições para API pública real.
 
 ---

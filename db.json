@@ -1,0 +1,29 @@
+{
+  "teams": [
+    {
+      "Name": "Imaginação",
+      "Genre": "Doubles",
+      "Format": "regI",
+      "Favorite": true,
+      "id": "g4JVW4bnuY8",
+      "Pokemon": []
+    },
+    {
+      "Name": "Blxck",
+      "Genre": "Singles",
+      "Format": "ou",
+      "Favorite": true,
+      "Pokemon": [],
+      "id": "u_ioBFO3tC4"
+    },
+    {
+      "Name": "Noite",
+      "Genre": "Doubles",
+      "Format": "regMD",
+      "Favorite": false,
+      "Pokemon": [],
+      "id": "Dk6BLAxZZoA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

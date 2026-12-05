@@ -32,66 +32,8 @@
       </button>
     </div>
     <!-- Lista de Equipes -->
-    <div class="row g-3 g-lg-4">
-      <!-- Time 1 -->
-      <div class="col-12 col-lg-6">
-        <div class="card card-lab p-3 p-md-4 shadow-sm h-100">
-          <div class="d-flex justify-content-between align-items-start mb-2">
-            <div>
-              <span class="badge badge-lab">VGC · REG G</span>
-              <h5 class="fw-bold mb-0 mt-1">Hyper Offense</h5>
-              <small class="text-secondary">Modificado há 2 dias</small>
-            </div>
-            <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#deleteTeamModal" title="Excluir equipe">
-              <i class="bi bi-trash"></i>
-            </button>
-          </div>
-
-          <div class="row row-cols-6 g-1 my-3 text-center">
-            <div class="col"><div class="p-1 bg-light rounded"><small style="font-size: 0.65rem;">Garchomp</small></div></div>
-            <div class="col"><div class="p-1 bg-light rounded"><small style="font-size: 0.65rem;">Corviknight</small></div></div>
-            <div class="col"><div class="p-1 bg-light rounded"><small style="font-size: 0.65rem;">Rotom-Wash</small></div></div>
-            <div class="col"><div class="p-1 bg-light rounded"><small style="font-size: 0.65rem;">Incineroar</small></div></div>
-            <div class="col"><div class="p-1 bg-light rounded"><small style="font-size: 0.65rem;">Flutter Mane</small></div></div>
-            <div class="col"><div class="p-1 bg-light rounded"><small style="font-size: 0.65rem;">Rillaboom</small></div></div>
-          </div>
-
-          <div class="d-flex gap-2 mt-auto">
-            <a href="/pages/builder/builder.html" class="btn btn-primary-lab btn-sm w-100"><i class="bi bi-play-circle me-1"></i> Carregar Time</a>
-            <button class="btn btn-outline-lab btn-sm"><i class="bi bi-share"></i></button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Time 2 -->
-      <div class="col-12 col-lg-6">
-        <div class="card card-lab p-3 p-md-4 shadow-sm h-100">
-          <div class="d-flex justify-content-between align-items-start mb-2">
-            <div>
-              <span class="badge bg-success-subtle text-success border">OU</span>
-              <h5 class="fw-bold mb-0 mt-1">Balance Core Lab</h5>
-              <small class="text-secondary">Modificado há 5 dias</small>
-            </div>
-            <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#deleteTeamModal">
-              <i class="bi bi-trash"></i>
-            </button>
-          </div>
-
-          <div class="row row-cols-6 g-1 my-3 text-center d-flex">
-            <div class="col"><div class="p-1 bg-light rounded"><small style="font-size: 0.65rem;">Ting-Lu</small></div></div>
-            <div class="col"><div class="p-1 bg-light rounded"><small style="font-size: 0.65rem;">Gholdengo</small></div></div>
-            <div class="col"><div class="p-1 bg-light rounded"><small style="font-size: 0.65rem;">Dondozo</small></div></div>
-            <div class="col"><div class="p-1 bg-light rounded"><small style="font-size: 0.65rem;">Clodsire</small></div></div>
-            <div class="col"><div class="p-1 bg-light rounded"><small style="font-size: 0.65rem;">Corviknight</small></div></div>
-            <div class="col"><div class="p-1 bg-light rounded"><small style="font-size: 0.65rem;">Gliscor</small></div></div>
-          </div>
-
-          <div class="d-flex gap-2 mt-auto">
-            <a href="builder.html" class="btn btn-primary-lab btn-sm w-100"><i class="bi bi-play-circle me-1"></i> Carregar Time</a>
-            <button class="btn btn-outline-lab btn-sm"><i class="bi bi-share"></i></button>
-          </div>
-        </div>
-      </div>
+    <div id="teamsContainer" class="row g-3 g-lg-4">
+      <!--cards das equipes renderizados pelo js com ajuda da API fake-->
     </div>
   </main>
 

@@ -158,7 +158,7 @@ npx json-server --watch db.json
 Por padrão, o servidor será disponibilizado em:
 
 ```text
-http://127.0.0.1:5500/pages/index.html
+http://127.0.0.1:5500/nidolab-UTFPR/app/index.html
 ```
 
 ### 5. Executar o frontend

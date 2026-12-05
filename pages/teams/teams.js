@@ -167,7 +167,7 @@ async function renderTeams(teams) {
                     </div>
 
                     <div class="d-flex gap-2 mt-auto">
-                        <a href="/pages/builder/builder.html"
+                        <a href="/nidolab-UTFPR/pages/builder/builder.html"
                            class="btn btn-primary-lab btn-sm w-100">
                             <i class="bi bi-play-circle me-1"></i> Carregar Time
                         </a>

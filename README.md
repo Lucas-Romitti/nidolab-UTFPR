@@ -203,7 +203,7 @@ As principais funcionalidades previstas para o Nidolab são:
 * [x] ID 15 — Node.js e NPM.
 * [x] ID 16 — Git/GitHub e `.gitignore`.
 * [x] ID 17 — README.md padronizado.
-* [ ] ID 18 — Organização modular dos arquivos.
+* [x] ID 18 — Organização modular dos arquivos.
 * [ ] ID 19 — ESLint e Prettier.
 
 ### RA4 — Bibliotecas JavaScript
@@ -215,7 +215,7 @@ As principais funcionalidades previstas para o Nidolab são:
 
 * [x] ID 22 — Requisições para API Fake para persistência.
 * [x] ID 23 — Requisições para API Fake para exibição de dados.
-* [ ] ID 24 — Requisições para API pública real.
+* [x] ID 24 — Requisições para API pública real.
 
 ---
 

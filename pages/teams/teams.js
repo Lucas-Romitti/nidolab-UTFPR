@@ -1,36 +1,55 @@
-const form = document.getElementById("createTeamForm");
-const teamName = document.getElementById("teamName");
-const teamGenre = document.getElementsByName("teamGenre")
-const doubles = document.getElementById("doubles");
-const singles = document.getElementById("singles");
-const teamFormat = document.getElementById("teamFormat");
-const teamMark = document.getElementById("teamMark")
-const successMessage = document.getElementById("successMessage");
+const form = $("#createTeamForm");
+const teamName = $("#teamName");
+const teamGenre = $("input[name='teamGenre']")
+const doubles = $("#doubles");
+const singles = $("#singles");
+const teamFormat = $("#teamFormat");
+const teamMark = $("#teamMark")
+const successMessage = $("#successMessage");
 
 function getFormats() {
-    if (doubles.checked) {
-        teamFormat.removeAttribute("disabled")
-        teamFormat.innerHTML ='<option value="regG">VGC · REG G</option>\n<option value="regD">VGC · REG D</option>\n<option value="regI">VGC · REG I</option>';
+    if (doubles.prop("checked")) {
+        teamFormat.prop("disabled", false)
+        teamFormat.html(`   
+            <option value="regI">VGC · REG A</option>
+            <option value="regI">VGC · REG B</option>
+            <option value="regI">VGC · REG C</option>
+            <option value="regI">VGC · REG D</option>
+            <option value="regI">VGC · REG E</option>
+            <option value="regI">VGC · REG F</option>
+            <option value="regG">VGC · REG G</option>
+            <option value="regD">VGC · REG D</option>
+            <option value="regI">VGC · REG J</option>
+            <option value="regI">VGC · REG C</option>
+            <option value="regI">VGC · REG M-A</option>
+            <option value="regI">VGC · REG M-B</option>
+            <option value="regI">VGC · REG M-C</option>
+            <option value="regI">VGC · REG M-D</option>
+            `)
     }
-    else if (singles.checked){
-        teamFormat.removeAttribute("disabled")
-        teamFormat.innerHTML ='<option value="ubers">Ubers</option>\n<option value="ou">OU</option>\n<option value="uu">UU</option>';
+    else if (singles.prop("checked")){
+        teamFormat.prop("disabled", false)
+        teamFormat.html(`
+            <option value="ubers">Ubers</option>
+            <option value="ou">OU</option>
+            <option value="uu">UU</option>
+            `);
     }
 }
 
 function setTeam() {
-    const name = teamName.value;
-    const format = teamFormat.value;
+    const name = teamName.val();
+    const format = teamFormat.val();
     let genre, mark = false;
 
-    if (doubles.checked) {
-        genre = doubles.value;
+    if (doubles.prop("checked")) {
+        genre = doubles.val();
     }
-    else if (singles.checked) {
-        genre = singles.value;
+    else if (singles.prop("checked")) {
+        genre = singles.val();
     }
 
-    if(teamMark.checked){
+    if(teamMark.prop("checked")){
         mark = true;
     }
 
@@ -49,34 +68,36 @@ function createTeam(team) {
     let teams = JSON.parse(localStorage.getItem("teams")) || [];
     teams.push(team);
     localStorage.setItem("teams", JSON.stringify(teams))
+    console.log(teams)
 }
-
 //função para dar o feedback de conclusão (+ fade out)
 function getSuccessAlert() {
-    const modalElement = document.getElementById("createTeamModal");
+    const modalElement = $("#createTeamModal");
     const modal = bootstrap.Modal.getInstance(modalElement);
     modal.hide();
 
-
-    successMessage.classList.remove("d-none");
+    successMessage
+        .removeClass("d-none")
+        .hide()
+        .fadeIn(500)
 
     setTimeout(() => {
-        successMessage.classList.add("fade-out");
-
-        setTimeout(() => {
-            successMessage.classList.add("d-none");
-            successMessage.classList.remove("fade-out");
-        }, 500)
+        successMessage.fadeOut(500, function(){
+        successMessage.addClass("d-none");
+        });
 
     },2000)
 }
 
-teamGenre.forEach((teamGenre) => {
-    teamGenre.addEventListener("change", getFormats)
+teamGenre.on("change", getFormats)
+$(document).ready(function(){
+    teamFormat.select2({
+        width: "100%" ,
+        dropdownParent: $("#createTeamModal")
+    });
 })
-form.addEventListener("submit", (event) => {
+form.on("submit", function(event){
     event.preventDefault();
     createTeam(setTeam());
-    console.log(JSON.parse(localStorage.getItem("teams")))
     getSuccessAlert();
 })

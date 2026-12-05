@@ -76,32 +76,39 @@ O projeto será disponibilizado posteriormente por meio do GitHub Pages.
 ## 🗂️ Estrutura do Projeto
 
 ```text
-nidolab/
+nidolab-UTFPR/
+├── app/
+│   ├── index.html
+│   ├── index.js
+│   └── nidolab-theme.css
+│ 
+├── assets/
+│   ├── favicon.ico
+│   ├── nidolab-logo.png
+│   └── ...
+│ 
+├── components/
+│   ├── header.html
+│   └── mobile-navbar.html
+│ 
 ├── docs/
 │   ├── architecture.md
 │   ├── design-system.md
 │   ├── prd.md
 │   └── spec.md
-│
-├── images/
-│   ├── favicon.ico
-│   ├── regulation-g-320.webp
-│   ├── regulation-g-768.webp
-│   ├── regulation-g-1920.webp
-│   ├── smogon-ou-320.webp
-│   ├── smogon-ou-768.webp
-│   └── smogon-ou-1920.webp
-│
-├── node_modules/...
-│
+│ 
 ├── pages/
-│   ├── builder.html
-│   ├── index.html
-│   ├── nidolab-theme.css
-│   ├── pokedex.html
-│   ├── pokemon.html
-│   └── teams.html
-│
+│   ├── builder
+│        └── builder.html
+│   ├── pokedex
+│        ├── pokedex.html
+│        └── pokedex.js
+│   ├── pokemon
+│        └── pokemon.html
+│   ├── teams
+│        ├── teams.html
+│        └── teams.js
+│ 
 ├── .gitignore
 ├── package-lock.json
 ├── package.json

@@ -55,76 +55,6 @@ async function searchPokemon() {
     }
 }
 
-function getSearchHistory(){
-    const history = localStorage.getItem("PokemonHistory");
-
-    return history ? JSON.parse(history) : []
-}
-
-function renderSearchHistory(){
-    const history = getSearchHistory();
-
-    historyContainer.empty();
-    if(history.length === 0){
-        historyContainer.append(
-            `<small class="text-muted">Nenhum Pokémon pesquisado recentemente.<small>`
-        );
-        return;
-    }
-
-    history.forEach(pokemon => {
-        const pokemonId = pokemon.id;
-        const pokemonName = pokemon.name.charAt(0).toUpperCase() + pokemon.name.slice(1);
-        const pokemonImage = pokemon.sprites.other["official-artwork"].front_default;
-        const pokemonTypes = pokemon.types.map(({ type }) => `
-        <span class="badge text-white" style="background-color: var(--type-${type.name}); font-size: 0.6rem;">
-            ${type.name.toUpperCase()}
-        </span>
-        `).join("");
-        const card = `
-        <div class="col-12">
-
-        <div class="d-flex flex-column gap-2">
-          <!-- ${pokemonName} -->
-          <div class="card card-lab p-3 border-2">
-            <div class="d-flex align-items-center justify-content-between">
-              <div class="d-flex align-items-center gap-3">
-                <div class="rounded-3 bg-white p-2 border">
-                  <img
-                src="${pokemonImage}"
-                alt="${pokemonName}"
-                width="52"
-                height="52"
-              >
-                </div>
-                <div>
-                  <div class="d-flex align-items-center gap-2 mb-1">
-                    <h6 class="fw-bold mb-0">${pokemonName}</h6>
-                    <span class="badge bg-dark" style="font-size: 0.65rem;">${"#"+pokemonId}</span>
-                  </div>
-                  <div class="d-flex gap-1">
-                    ${pokemonTypes}
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        `
-
-        historyContainer.append(card)
-    })
-
-}
-
-function saveSearchHistory(pokemon){
-    const history = getSearchHistory();
-    const updatedHistory = [
-        pokemon,...history.filter(item => item.id !== pokemon.id)
-    ].slice(0, 5);
-
-    localStorage.setItem("PokemonHistory", JSON.stringify(updatedHistory));
-}
-
 function renderPokemon(pokemon){
     const height = pokemon.height / 10;
     const weight = pokemon.weight / 10;
@@ -189,6 +119,76 @@ function renderPokemon(pokemon){
 
 }
 
+function getSearchHistory(){
+    const history = localStorage.getItem("PokemonHistory");
+
+    return history ? JSON.parse(history) : []
+}
+
+function saveSearchHistory(pokemon){
+    const history = getSearchHistory();
+    const updatedHistory = [
+        pokemon,...history.filter(item => item.id !== pokemon.id)
+    ].slice(0, 5);
+
+    localStorage.setItem("PokemonHistory", JSON.stringify(updatedHistory));
+}
+
+function renderSearchHistory(){
+    const history = getSearchHistory();
+
+    historyContainer.empty();
+    if(history.length === 0){
+        historyContainer.append(
+            `<small class="text-muted">Nenhum Pokémon pesquisado recentemente.<small>`
+        );
+        return;
+    }
+
+    history.forEach(pokemon => {
+        const pokemonId = pokemon.id;
+        const pokemonName = pokemon.name.charAt(0).toUpperCase() + pokemon.name.slice(1);
+        const pokemonImage = pokemon.sprites.other["official-artwork"].front_default;
+        const pokemonTypes = pokemon.types.map(({ type }) => `
+        <span class="badge text-white" style="background-color: var(--type-${type.name}); font-size: 0.6rem;">
+            ${type.name.toUpperCase()}
+        </span>
+        `).join("");
+        const card = `
+        <div class="col-12">
+
+        <div class="d-flex flex-column gap-2">
+          <!-- ${pokemonName} -->
+          <div class="card card-lab p-3 border-2">
+            <div class="d-flex align-items-center justify-content-between">
+              <div class="d-flex align-items-center gap-3">
+                <div class="rounded-3 bg-white p-2 border">
+                  <img
+                src="${pokemonImage}"
+                alt="${pokemonName}"
+                width="52"
+                height="52"
+              >
+                </div>
+                <div>
+                  <div class="d-flex align-items-center gap-2 mb-1">
+                    <h6 class="fw-bold mb-0">${pokemonName}</h6>
+                    <span class="badge bg-dark" style="font-size: 0.65rem;">${"#"+pokemonId}</span>
+                  </div>
+                  <div class="d-flex gap-1">
+                    ${pokemonTypes}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        `
+
+        historyContainer.append(card)
+    })
+
+}
+
 $(document).ready(async function () {
     renderSearchHistory()
 })
@@ -204,6 +204,7 @@ pokemonSearch.on("keydown", function(event) {
                 }
                 renderPokemon(pokemon);
                 saveSearchHistory(pokemon);
+                renderSearchHistory();
             }
         )
         }

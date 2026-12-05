@@ -136,7 +136,7 @@ npm install
 
 O JSON Server será utilizado para disponibilizar a API Fake da aplicação.
 
-Caso esteja configurado como script no `package.json`:
+Caso esteja configurado como script no `package.json` execute em utro terminal:
 
 ```bash
 npm run json-server
@@ -196,7 +196,7 @@ As principais funcionalidades previstas para o Nidolab são:
 * [x] ID 11 — Validação HTML nativa.
 * [x] ID 12 — Validações customizadas utilizando REGEX.
 * [x] ID 13 — Utilização de checkbox, radio e select.
-* [ ] ID 14 — Utilização de localStorage/sessionStorage.
+* [x] ID 14 — Utilização de localStorage/sessionStorage.
 
 ### RA3 — Ferramentas de desenvolvimento
 

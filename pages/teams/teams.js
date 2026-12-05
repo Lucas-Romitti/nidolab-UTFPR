@@ -6,6 +6,24 @@ const singles = $("#singles");
 const teamFormat = $("#teamFormat");
 const teamMark = $("#teamMark")
 const successMessage = $("#successMessage");
+const teamsError = $("#teamsError")
+
+function validateTeamName() {
+    const input = teamName[0];
+
+    if (input.validity.valueMissing) {
+        input.setCustomValidity("Por favor, informe o nome da equipe.");
+    }
+    else if (input.validity.tooShort) {
+        input.setCustomValidity("O nome precisa ter pelo menos 3 caracteres.");
+    }
+    else if (input.validity.tooLong) {
+        input.setCustomValidity("O nome pode ter no máximo 30 caracteres.");
+    }
+    else {
+        input.setCustomValidity("");
+    }
+}
 
 function getFormats() {
     if (doubles.prop("checked")) {
@@ -82,15 +100,22 @@ async function postTeam(team) {
 }
 
 async function getTeams() {
-    const response = await fetch("http://localhost:3000/teams");
-    if (!response.ok) {
-        throw new Error("Erro ao buscar equipes: " + response.status);
+    try {
+        const response = await fetch("http://localhost:3000/teams");
+        if (!response.ok) {
+            throw new Error("Erro ao buscar equipes: " + response.status);
+        }
+
+        const teams = await response.json();
+        return teams;
+
+    } catch (error) {
+        console.error(error);
+        teamsError.removeClass("d-none");
+        teamsError.addClass("d-flex")
+        return null;
     }
-
-    const teams = await response.json();
-    return teams;
 }
-
 async function renderTeams(teams) {
     const teamsContainer = $("#teamsContainer");
     
@@ -188,10 +213,11 @@ $(document).ready(async function(){
         const teams = await getTeams();
         renderTeams(teams);
     } catch (error) {
-        console.error("Erro ao carregar equipes: ", error)
+        
     }
 
 })
+teamName.on("input", validateTeamName)
 teamGenre.on("change", getFormats)
 form.on("submit", async function(event){
     event.preventDefault();
